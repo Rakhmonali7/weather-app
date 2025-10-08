@@ -1,0 +1,23 @@
+{
+  "name": "weather-service",
+  "version": "1.0.0",
+  "description": "Weather service using Open-Meteo with Redis (or in-memory) cache and hourly temperature chart.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "ts-node-esm src/app.ts"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5",
+    "@types/node": "^20.11.30"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
